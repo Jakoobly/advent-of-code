@@ -1,3 +1,3 @@
-# 🎄 Advent of Code 2026
+# 🎄 Advent of Code 
 
 Meine Python-Lösungen für den Rätsel-Adventskalender. Frohes Knobeln! ⭐
